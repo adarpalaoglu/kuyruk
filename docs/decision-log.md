@@ -760,7 +760,7 @@ Status key: **Draft** = written from my answers, waiting for my approval · **Ap
 
 ### D135 — The question is about the usual way of building, not about FastAPI
 - **Options:** keep "For long AI jobs, where exactly do FastAPI's built-in pieces fail, and what is the smallest fix for each?" · "When you build an AI job service the usual way with FastAPI, where does it break, and what is the smallest fix for each?"
-- **Decision:** the second. Changed in the spec, the write-up, `docs/experiments.md` and `CLAUDE.md`. The README's first paragraph already said it this way. The interface never showed the question, so it is unchanged.
+- **Decision:** the second. Changed in the spec, the write-up and `docs/experiments.md`. The README's first paragraph already said it this way. The interface never showed the question, so it is unchanged.
 - **Why:** the failures come from the usual way of writing the code, not from FastAPI itself.
 - **Date:** 14 Nov 2026 · **Status:** Approved (14 Nov 2026)
 

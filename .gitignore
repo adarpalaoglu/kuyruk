@@ -24,3 +24,8 @@ htmlcov/
 
 # Pictures of failed browser tests (tests/browser).
 browser-failures/
+
+# Local working notes (kept out of the public repo)
+CLAUDE.md
+docs/progress.md
+docs/explain-map.md

@@ -4,8 +4,7 @@
 
 <!--
 Every number is labelled and checked against the data by
-`uv run python -m bench.check_numbers` (D131). No em dashes, en dashes or
-semicolons (a test checks this, D132). The opinions are Adar's own words.
+`uv run python -m bench.check_numbers` (D131).
 -->
 
 ## The question

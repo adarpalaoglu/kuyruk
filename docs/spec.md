@@ -1,7 +1,7 @@
 # Kuyruk — specification
 
 Owner and decision-maker: Adar Palaoğlu. Code: Claude Code. Last updated: 14 November 2026.
-Reasons for every decision: `docs/decision-log.md`. Status: `docs/progress.md`.
+Reasons for every decision: `docs/decision-log.md`.
 
 ---
 
@@ -205,7 +205,7 @@ Broken: job run with FastAPI `BackgroundTasks` inside the API; kill the API cont
 
 ## 10. Web interface
 
-Two equal ways to use Kuyruk: `/docs` for developers; the web interface for everyone else. **Everything possible on `/docs` must be possible in the interface** (a parity checklist in `docs/progress.md`, checked at the end).
+Two equal ways to use Kuyruk: `/docs` for developers; the web interface for everyone else. **Everything possible on `/docs` must be possible in the interface** (a parity checklist, checked at the end).
 
 - Look: professional, clean, minimal; one font, one main colour, lots of white space. Responsive (works on phone). Basic accessibility (labels, contrast, keyboard).
 - Turkish / English switch.
@@ -218,7 +218,7 @@ Two equal ways to use Kuyruk: `/docs` for developers; the web interface for ever
 
 ## 11. Deliverables
 
-`app/`, `tests/`, `bench/`, `docker/`, `web/`, `compose.yaml`, `.github/workflows/ci.yml` and `release.yml`, `docs/decision-log.md`, `docs/experiments.md`, `docs/progress.md`, README, 1–2 page write-up, MIT licence.
+`app/`, `tests/`, `bench/`, `docker/`, `web/`, `compose.yaml`, `.github/workflows/ci.yml` and `release.yml`, `docs/decision-log.md`, `docs/experiments.md`, README, 1–2 page write-up, MIT licence.
 
 README order: one-sentence summary → GIF (recorded from demo mode by `scripts/record_gif.py`: send the sample reviews, the dots, a simulated crash, the recovery notice, the job finishing; 10–15 s, under 5 MB) → what it does, in plain words → a tour in pictures (5 screenshots made by `scripts/screenshots.py`: Welcome, a live job, the crash recovery notice, results, The experiments; one plain caption each; D136) → diagram → run it yourself (`docker compose up`) → API overview → four experiments, one chart and one-line finding each → bonus findings (Turkish cost, texts at once) → key decisions → limits and what I'd do next → "The stack is standard. The experiments and decisions are mine." → credits.
 
@@ -258,13 +258,13 @@ README order: one-sentence summary → GIF (recorded from demo mode by `scripts/
 
 **C. Experiments:** real AI measured (100 texts, setup notes, warm-up) · E1–E4 each with a prediction written first, results and one main chart · E1/E2 sensitivity + real-AI check · one command reruns everything · Turkish vs English table.
 
-**D. Explained:** decision log complete and approved by Adar · README in the order above · write-up done · Adar can answer every hard question in his own words without notes.
+**D. Explained:** decision log complete · README in the order above · write-up done · every hard question below answered.
 
 **E. Published:** CI publishes the image from main · repo public, MIT licence, no secrets · versions pinned, nothing needs upkeep.
 
 ---
 
-## 14. Hard questions Adar must answer unaided
+## 14. Hard questions the design must answer
 - Why does `async def` + `time.sleep` freeze everyone, while plain `def` doesn't (until the thread pool runs out)?
 - With 4 uvicorn workers, what happens to `BackgroundTasks` jobs, and why doesn't that fix E2?
 - What is the key in `dependency_overrides`, and why does overriding `get_session` affect every route?

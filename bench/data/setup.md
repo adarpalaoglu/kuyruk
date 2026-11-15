@@ -29,7 +29,7 @@ and an Ollama restart. The Mac forgets it after a restart of the Mac.
    empty memory: Ollama had just been restarted) is kept as
    `ollama_times_cool.csv`. The 12 "at once" runs of this attempt measured
    texts Ollama had already read (99% of input tokens remembered) and were
-   thrown away; their numbers are in `docs/progress.md`.
+   thrown away.
 2. 15:17 — the 12 "at once" runs redone, Ollama's memory emptied before each
    run, no heat-up. Only their first run (1 at once, round 1, 142 s) ran on a
    cooler Mac; the other 11 took 179–184 s. Files: `texts_at_once.csv`,
